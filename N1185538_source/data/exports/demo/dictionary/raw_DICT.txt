@@ -1,0 +1,180 @@
+==============================================================
+  DICTIONARY ATTACK DATASET  —  Common passwords + all hashes
+  All passwords confirmed present in rockyou.txt
+==============================================================
+
+Password: 123456
+  MD5:      e10adc3949ba59abbe56e057f20f883e
+  SHA1:     7c4a8d09ca3762af61e59520943dc26494f8941b
+  SHA256:   8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92
+  bcrypt:   $2b$10$cJlqa76uQhdT0UkrsxIiUOZaA67pdsbeCrAMPPiT8gWHGk3tTE4Li
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$uJd4P2leU3a4fH2TSCuiLg$zhIaad2RYPH+VQlpbebJATBQKpkEJlFimYI+O6e0DEA
+
+Password: password
+  MD5:      5f4dcc3b5aa765d61d8327deb882cf99
+  SHA1:     5baa61e4c9b93f3f0682250b6cf8331b7ee68fd8
+  SHA256:   5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8
+  bcrypt:   $2b$10$i6/f3ViP44/VGIlL/QytoOF.oRr3cccJaYi9dvuyYNfhRH0rPVlUm
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$sJ4yUiKqOtEK49BsVGsTDg$yixqMuIDzD7Ls4QbhUl+rxzJzqt/VQG4J39WB2HoDVY
+
+Password: 12345678
+  MD5:      25d55ad283aa400af464c76d713c07ad
+  SHA1:     7c222fb2927d828af22f592134e8932480637c0d
+  SHA256:   ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f
+  bcrypt:   $2b$10$9MjVja3AOg64w1pu.0CgjOeCz4gP.7zB5rdXwMmxZ/307yoHiqI6.
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$79us5OGrxlgvw8j2Zgrq8A$LH6TcifbzplU5f1/rasEqz97JyBfJMP+pTfLGWQkSi8
+
+Password: qwerty
+  MD5:      d8578edf8458ce06fbc5bb76a58c5ca4
+  SHA1:     b1b3773a05c0ed0176787a4f1574ff0075f7521e
+  SHA256:   65e84be33532fb784c48129675f9eff3a682b27168c0ea744b2cf58ee02337c5
+  bcrypt:   $2b$10$ywCjJov6cW1hBbxjHU3qMe1RrE8uWQ3C3Uov/naqawno4Cgxngqy6
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$fIhkB6rmVGaMeCcKTOU2SA$3TvfF9vgf8z+H0DSIxdFl/wT/FnzXGpjPTdkgT/KmJM
+
+Password: 123456789
+  MD5:      25f9e794323b453885f5181f1b624d0b
+  SHA1:     f7c3bc1d808e04732adf679965ccc34ca7ae3441
+  SHA256:   15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225
+  bcrypt:   $2b$10$tbZANiezD0JTdqIiy1MdteTtet/kUVMKLSpLXSvJzQ9FORJ4WDwH2
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$Gu15lKBvV/hJsgsWqd7tbw$RE4APXCJnq1oTpChXr7aD3jjl8k7jlc1QyFdLxjOwys
+
+Password: 12345
+  MD5:      827ccb0eea8a706c4c34a16891f84e7b
+  SHA1:     8cb2237d0679ca88db6464eac60da96345513964
+  SHA256:   5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5
+  bcrypt:   $2b$10$BvqbGR6Itd3.Y5Jg04ZuaOXipVsR7w1D6OIrPNHkNzaCQl.YwIKJq
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$5JK/m5uoSsAnRiLJBtgM4A$Y+8ls+06cP/rVv+feXoRyxQA46n0vCWMbkNVPXIiE78
+
+Password: 1234
+  MD5:      81dc9bdb52d04dc20036dbd8313ed055
+  SHA1:     7110eda4d09e062aa5e4a390b0a572ac0d2c0220
+  SHA256:   03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4
+  bcrypt:   $2b$10$owyEHdpoM2i6O54w88c9T.pDl9sZ6WTvBvCRuviYUuvm22FvR4bda
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$mYYgOkq2esyOtYqojlFKzA$v/nAWBbV9FjwrBIP5ZHpW+h4B5Nn5w0pO9Zf1nfaRYE
+
+Password: 111111
+  MD5:      96e79218965eb72c92a549dd5a330112
+  SHA1:     3d4f2bf07dc1be38b20cd6e46949a1071f9d0e3d
+  SHA256:   bcb15f821479b4d5772bd0ca866c00ad5f926e3580720659cc80d39c9d09802a
+  bcrypt:   $2b$10$Jj26L1JvebTknO5hz.B7puC4jP0y57E9CwbcS8b1Lna1DFd6KPafy
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$XU553ctnOAkEjGtNX2CQqw$Obb9Ul1j8Kdr77jlK4wWfxWIzO6rOmELHOG27EeCLf0
+
+Password: 1234567
+  MD5:      fcea920f7412b5da7be0cf42b8c93759
+  SHA1:     20eabe5d64b0e216796e834f52d61fd0b70332fc
+  SHA256:   8bb0cf6eb9b17d0f7d22b456f121257dc1254e1f01665370476383ea776df414
+  bcrypt:   $2b$10$FngIbsDysssQOtCWYA0uQ.e5bvf9DjHdPuxt4ePYnsnAnvdsWOIsm
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$980NtFEfa4YliN8c8VB1kw$DSPgvANvfLRDUc1/+R8nCvQQIK2M6+uiZVPJpbprvdg
+
+Password: dragon
+  MD5:      8621ffdbc5698829397d97767ac13db3
+  SHA1:     af8978b1797b72acfff9595a5a2a373ec3d9106d
+  SHA256:   a9c43be948c5cabd56ef2bacffb77cdaa5eec49dd5eb0cc4129cf3eda5f0e74c
+  bcrypt:   $2b$10$42rwF3WnyPqZP5OxbAveae9XRxd5RtorllE7OCpfRluQoPcoy/4Ky
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$XLszh5IpsyAc37JGJiJkrw$04kXnWSWAeEwIpgibg5JhBWu8JaJzzhWFfWo0aRwR2A
+
+Password: 1234567890
+  MD5:      e807f1fcf82d132f9bb018ca6738a19f
+  SHA1:     01b307acba4f54f55aafc33bb06bbbf6ca803e9a
+  SHA256:   c775e7b757ede630cd0aa1113bd102661ab38829ca52a6422ab782862f268646
+  bcrypt:   $2b$10$cixQSzreqCua/Pk2jowHOeUYcZ5CX1Xr0Jij0DL3r94Is3fgSy6NK
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$yI/XKh3sN6C39U9y8R7YWQ$b153+auZwktWDD7DtSYP/8M01jipYVdPfm9/P/Ikaak
+
+Password: michael
+  MD5:      0acf4539a14b3aa27deeb4cbdf6e989f
+  SHA1:     17b9e1c64588c7fa6419b4d29dc1f4426279ba01
+  SHA256:   34550715062af006ac4fab288de67ecb44793c3a05c475227241535f6ef7a81b
+  bcrypt:   $2b$10$zO2J5jra1rFBSnxbCUgwaeIEsMv7rtyqGbXwmTuwFZyT53knB4X8i
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$Lx3zqWKCgxusorpGqDl79Q$lbufD5vlG+5H/Eg5ml65kfX6ROAbwigSYKF9wp61kYw
+
+Password: x654321
+  MD5:      c0f794b287c59b37ce4c9cf2b0cd3527
+  SHA1:     47fdc8369806ea0ac51caf008a228019d20bb705
+  SHA256:   9220d32a318c0dcecec0358c7f4b42b94b78396a6772f72efd1b90466b0e1478
+  bcrypt:   $2b$10$Wvo4eALd0UFj2dGCRsJGZOu2LQo9tModE9rjgLlK96ZWIuDuZ2yUO
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$G913MsfdRaOsY5D/aHuSAQ$6Rw0f9xcasTjlGIgo2J8M44JvT+GGxq9dZkzHHspGYI
+
+Password: sunshine
+  MD5:      0571749e2ac330a7455809c6b0e7af90
+  SHA1:     8d6e34f987851aa599257d3831a1af040886842f
+  SHA256:   a941a4c4fd0c01cddef61b8be963bf4c1e2b0811c037ce3f1835fddf6ef6c223
+  bcrypt:   $2b$10$jWUtfJKBh/gvE0F/Xi6AbuXB0/scqJHnhZ76jt..wcnSxMwdNedRi
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$jS0OZjGi5sfBJ+uZptuA1A$bgFJyuMoidBeqFuJx5sjGA42fTEFwc9mzBjZqXhlxQ4
+
+Password: iloveyou
+  MD5:      f25a2fc72690b780b2a14e140ef6a9e0
+  SHA1:     ee8d8728f435fd550f83852aabab5234ce1da528
+  SHA256:   e4ad93ca07acb8d908a3aa41e920ea4f4ef4f26e7f86cf8291c5db289780a5ae
+  bcrypt:   $2b$10$dCa6jD.POQgjQ1Y7b8kwBOqKY0RD.dRsPrIO.q9GGuHUW7qLwd1ge
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$A6DP7QUVQMOnqNlPqrhn5w$8xTu3l6QClbNib6ZrzfwYN4gi0Ca5trW/ZzyxTisGBk
+
+Password: princess
+  MD5:      8afa847f50a716e64932d995c8e7435a
+  SHA1:     775bb961b81da1ca49217a48e533c832c337154a
+  SHA256:   04e77bf8f95cb3e1a36a59d1e93857c411930db646b46c218a0352e432023cf2
+  bcrypt:   $2b$10$9DaAIo7nGlcIPq4duqJ2U.wurNRs4w1gIo8nX5oPgNymmPPiCXr2W
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$fDFDSKcQpdMqapl12z+nJQ$LqgkYsht9lwS4aCoXElNklI7+Yfqx9utJu1Gi+278RQ
+
+Password: admin
+  MD5:      21232f297a57a5a743894a0e4a801fc3
+  SHA1:     d033e22ae348aeb5660fc2140aec35850c4da997
+  SHA256:   8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918
+  bcrypt:   $2b$10$1w.cTzi128QHSI2vLOPHhuRayGu46LmM6uWXoJlT7MTzRsFHWFh4G
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$2LSDcECKgTtOfC70ya4A6Q$6kEbBz5d5OhUGyOeS3EgL5S8Kvi/VmEdZgkrx4XMMog
+
+Password: welcome
+  MD5:      40be4e59b9a2a2b5dffb918c0e86b3d7
+  SHA1:     c0b137fe2d792459f26ff763cce44574a5b5ab03
+  SHA256:   280d44ab1e9f79b5cce2dd4f58f5fe91f0fbacdac9f7447dffc318ceb79f2d02
+  bcrypt:   $2b$10$YPa4Qaj8KT8oOLBWPKYQzusL/2.D37nltWPbGwzAE0aCTGMllROeq
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$3MI9b2resK/6QrLfBxq9Lw$hPns4u6E+Dx4HiI5xkZd9ne+z+aCvFm9o0PVunYvyus
+
+Password: shadow
+  MD5:      3bf1114a986ba87ed28fc1b5884fc2f8
+  SHA1:     ed9d3d832af899035363a69fd53cd3be8f71501c
+  SHA256:   0bb09d80600eec3eb9d7793a6f859bedde2a2d83899b70bd78e961ed674b32f4
+  bcrypt:   $2b$10$GjbghhbGk.D8NEAsDyCtOOPOyyVfJ5JTW5MWp9rUZK3qQ.eHVeKI.
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$0xnkiRER5DMX5TuyVvuqxA$wwkG9iX34nAA1oyqXGA1/o8jKvLqb4S7BUL5YG8v/ao
+
+Password: superman
+  MD5:      84d961568a65073a3bcf0eb216b2a576
+  SHA1:     18c28604dd31094a8d69dae60f1bcd347f1afc5a
+  SHA256:   73cd1b16c4fb83061ad18a0b29b9643a68d4640075a466dc9e51682f84a847f5
+  bcrypt:   $2b$10$kX6CEMKcyKM8PdEmdoN5O.u6gPKdr9m.OHVpta4MAI/20pip/EvOq
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$F4zSJUo+Xmv7dUZHdnIpsQ$/jVKVPQYWVpZhpEVnKASP4mS9fbpCS3DjTx1Ll6/7T4
+
+Password: master
+  MD5:      eb0a191797624dd3a48fa681d3061212
+  SHA1:     4f26aeafdb2367620a393c973eddbe8f8b846ebd
+  SHA256:   fc613b4dfd6736a7bd268c8a0e74ed0d1c04a959f59dd74ef2874983fd443fc9
+  bcrypt:   $2b$10$EUrrIM7TexRQCZYSN4BAcuSrjbbsnKCrzcxjpJE5SyPA./.Fk84P2
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$DJN+FVIOHL+5yKVS3plomQ$jFVJNEWmLSEkRzlBi5KddqsyBmoUEkhnOmR2wTPQGw4
+
+Password: hello
+  MD5:      5d41402abc4b2a76b9719d911017c592
+  SHA1:     aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d
+  SHA256:   2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824
+  bcrypt:   $2b$10$0gOf6xoqlfu8PUVwU2k18.Va2TZv6p4dDyN/CZof9oHsg8i5t5EwO
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$iVNz1sLZfRBww3Dq9Tps/w$XKh0pUXcftbP4dY85nyQW5HJ23UTSAeRWGcQWkp6LOQ
+
+Password: monkey
+  MD5:      d0763edaa9d9bd2a9516280e9044d885
+  SHA1:     ab87d24bdc7452e55738deb5f868e1f16dea5ace
+  SHA256:   000c285457fc971f862a79b786476c78812c8897063c6fa9c045f579a3b2d63f
+  bcrypt:   $2b$10$Nv35V73qHoy1ZCltgCXhReb7V7rsrETrc7nodIxbuElm2.jlaSrH2
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$eO2zyEOdI3WRAd7fKSUErw$yUZr68PHZg6aHz6NfudjLKjTzapTukU3ilhiDHQkOEQ
+
+Password: letmein
+  MD5:      0d107d09f5bbe40cade3de5c71e9e9b7
+  SHA1:     b7a875fc1ea228b9061041b7cec4bd3c52ab3ce3
+  SHA256:   1c8bfe8f801d79745c4631d09fff36c82aa37fc4cce4fc946683d7b336b63032
+  bcrypt:   $2b$10$wUU/wX3ZFPYSGtOXnzCW6.vtMQrDfLZ66TV7dZTbgU9UHvokYcMJm
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$tx4tILSyxvZX9fA2OkBL1w$Amgk3We19wR5HFfhM0khgYvslNc0dsdpII+L3Yln9q8
+
+Password: trustno1
+  MD5:      5fcfd41e547a12215b173ff47fdd3739
+  SHA1:     e68e11be8b70e435c65aef8ba9798ff7775c361e
+  SHA256:   203b70b5ae883932161bbd0bded9357e763e63afce98b16230be33f0b94c2cc5
+  bcrypt:   $2b$10$v37ANwkWCfthhBE7/HoXYuERneW9IJnRaHgiC0xJ/k3G.OexGOo5W
+  argon2id: $argon2id$v=19$m=262144,t=1,p=1$9Mj2rh0w8t1Y9/uNdAsMPg$hzsKPKusHp79S2zI6j7eSHKP8EJrES4K7DyiSaf6RZY
+
